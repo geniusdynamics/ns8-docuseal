@@ -19,8 +19,7 @@ reponame="docuseal"
 corepack_version=0.36.0
 
 # renovate: datasource=docker packageName=docker.io/docuseal/docuseal
-docuseal_version=2.5.2
-
+docuseal_version=2.5.3
 # Create a new empty container image
 container=$(buildah from scratch)
 
